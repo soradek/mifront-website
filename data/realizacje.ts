@@ -606,6 +606,62 @@ export const projects: Project[] = [
     ]
   },
   {
+    "slug": "przedpokoj-ryflowany-2026",
+    "category": "pokoje",
+    "title": "Przedpokój z ryflowanymi frontami",
+    "description": "Białe ryflowane fronty: szafka wisząca, ławka z tapicerowanym siedziskiem i miejscem na buty oraz wisząca konsola przy podświetlanym lustrze.",
+    "photos": [
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-1.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 1"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-2.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 2"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-3.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 3"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-4.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 4"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-5.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 5"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-6.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 6"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-7.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 7"
+      },
+      {
+        "src": "/realizacje/przedpokoj-ryflowany-2026-8.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Przedpokój z ryflowanymi frontami, zdjęcie 8"
+      }
+    ]
+  },
+  {
     "slug": "przedpokoj",
     "category": "pokoje",
     "title": "Przedpokoje",
