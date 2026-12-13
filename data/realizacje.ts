@@ -688,6 +688,58 @@ export const projects: Project[] = [
     ]
   },
   {
+    "slug": "lazienka-niebieska-braz-2026",
+    "category": "lazienki",
+    "title": "Łazienka z szaroniebieską szafką i brązową zabudową",
+    "description": "Wisząca szafka pod umywalkę z szufladami w kolorze szaroniebieskim i zabudowa ściany za WC z bezuchwytowymi frontami w matowym brązie, do sufitu.",
+    "photos": [
+      {
+        "src": "/realizacje/lazienka-niebieska-braz-2026-1.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Łazienka z szaroniebieską szafką i brązową zabudową, zdjęcie 1"
+      },
+      {
+        "src": "/realizacje/lazienka-niebieska-braz-2026-2.jpg",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Łazienka z szaroniebieską szafką i brązową zabudową, zdjęcie 2"
+      },
+      {
+        "src": "/realizacje/lazienka-niebieska-braz-2026-3.jpg",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Łazienka z szaroniebieską szafką i brązową zabudową, zdjęcie 3"
+      },
+      {
+        "src": "/realizacje/lazienka-niebieska-braz-2026-4.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Łazienka z szaroniebieską szafką i brązową zabudową, zdjęcie 4"
+      },
+      {
+        "src": "/realizacje/lazienka-niebieska-braz-2026-5.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Łazienka z szaroniebieską szafką i brązową zabudową, zdjęcie 5"
+      }
+    ]
+  },
+  {
+    "slug": "lazienka-wc-orzech-2026",
+    "category": "lazienki",
+    "title": "Zabudowa WC w dekorze drewna",
+    "description": "Zabudowa stelaża WC z otwartą wnęką i szafkami do sufitu w ciemnym dekorze drewna.",
+    "photos": [
+      {
+        "src": "/realizacje/lazienka-wc-orzech-2026-1.jpg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Zabudowa WC w dekorze drewna, zdjęcie 1"
+      }
+    ]
+  },
+  {
     "slug": "lazienka",
     "category": "lazienki",
     "title": "Szafka łazienkowa pod umywalkę nablatową",
